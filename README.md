@@ -29,10 +29,11 @@ It is designed for enterprise environments, microservices architectures, and any
 
 ## Requirements
 
-- WordPress 6.0+
+- WordPress 5.0+
 - PHP 8.1+
-- Keycloak 18+
-- HTTPS enabled (strongly recommended)
+- Keycloak 12+
+
+No external depandency (composer, npm, etc.)
 
 ---
 
